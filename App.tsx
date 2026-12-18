@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import * as Sentry from '@sentry/react-native';
 import { StatusBar, View, Image, ActivityIndicator, useColorScheme } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { Inter_400Regular } from '@expo-google-fonts/inter/400Regular';
@@ -120,4 +121,4 @@ function App() {
   );
 }
 
-export default App;
+export default Sentry.wrap(App);

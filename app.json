@@ -54,7 +54,15 @@
         }
       ],
       "./plugins/withReleaseSigning",
-      "./plugins/withAbiSplits"
+      "./plugins/withAbiSplits",
+      [
+        "@sentry/react-native/expo",
+        {
+          "url": "https://sentry.io/",
+          "project": "taalswipe",
+          "organization": "ssoggytacoman"
+        }
+      ]
     ],
     "owner": "ssoggy-group",
     "extra": {
